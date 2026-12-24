@@ -1,0 +1,2 @@
+[rhel_servers]
+<SERVER_IP> ansible_user=<USER>
