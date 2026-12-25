@@ -1,0 +1,16 @@
+---
+base_packages:
+  - vim
+  - git
+  - curl
+  - wget
+  - htop
+  - tmux
+  - tar
+  - unzip
+  - dnf-automatic
+  - policycoreutils-python-utils
+
+allowed_firewall_services:
+  - ssh
+  - cockpit
