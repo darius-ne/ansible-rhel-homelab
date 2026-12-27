@@ -1,0 +1,8 @@
+---
+- name: Configure and harden RHEL 10 servers
+  hosts: rhel_servers
+  become: true
+
+  roles:
+    - baseline
+    - ssh_hardening
